@@ -15,7 +15,7 @@
   <tr><td colspan="3" align="center">
     <sub>✦ FEATURED QUEST · BROWSER GAMES</sub><br /><br />
     <a href="https://lorota.app"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/lorota/symbol.webp" height="64" alt="" /> <img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/lorota/wordmark.webp" height="64" alt="Lorota.app" /></a>
-    <p>Forbidden words, mysteries and trivia. My Portuguese-language games, together in one place.</p>
+    <p>Forbidden words, mysteries and trivia. My games in Portuguese, English and Spanish, together in one place.</p>
     <a href="https://lorota.app"><b>Explore Lorota ↗</b></a><br /><br />
   </td></tr>
   <tr>
