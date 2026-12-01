@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="125" viewBox="0 0 590 125" role="img" aria-label="Sintonia">
+  <title>Sintonia</title>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#eadfbf"/></linearGradient>
+    <g id="letters" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M62 34C47 22 20 23 18 41C15 61 61 48 61 72C61 94 31 99 14 84"/>
+      <path d="M94 31L93 90"/>
+      <path d="M130 93V31L174 92V29"/>
+      <path d="M211 29H253M232 30V90"/>
+      <path d="M315 28C282 28 278 91 312 91C347 91 349 28 315 28Z"/>
+      <path d="M378 92V30L422 91V28"/>
+      <path d="M460 29L459 90"/>
+      <path d="M499 91V48C499 20 552 20 552 48V91M500 66H551"/>
+    </g>
+  </defs>
+  <g transform="translate(12 1) skewX(-6)">
+    <use href="#letters" transform="translate(0 6)" stroke="#0b272d" stroke-width="30"/>
+    <use href="#letters" transform="translate(0 4)" stroke="#7dd4c0" stroke-width="24"/>
+    <use href="#letters" stroke="#0b272d" stroke-width="28"/>
+    <use href="#letters" stroke="url(#paper)" stroke-width="21"/>
+    <path d="M311 63L325 45" fill="none" stroke="#0b272d" stroke-width="7" stroke-linecap="round"/>
+    <path d="M311 62L324 45" fill="none" stroke="#ff9177" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="311" cy="63" r="5" fill="#f8cc5b" stroke="#0b272d" stroke-width="2"/>
+  </g>
+</svg>
