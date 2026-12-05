@@ -37,7 +37,16 @@
   <tr>
     <td width="33.333%" valign="top" align="center"><a href="https://github.com/maiqbr/Spellbook"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/spellbook-logo.png" height="28" alt="" /> <b>Spellbook</b></a><br /><sub>Windows tray utility · Autoclicker &amp; keep active</sub></td>
     <td width="33.333%" valign="top" align="center"><a href="https://github.com/maiqbr/grimorio-erp"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/grimorio-icon.svg" height="28" alt="" /> <b>Grimório</b></a><br /><sub>Personal workspace · Tasks, calendar & notes</sub></td>
-    <td width="33.333%" valign="top" align="center"><a href="https://nin.maiq.dev"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/mistscroll-logo.png" height="28" alt="" /> <b>MistScroll</b></a><br /><sub>NinOnline communities · Discord dashboard</sub></td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+<table align="center" width="100%">
+  <tr><td colspan="2" align="center"><b>Nin Online</b><br /><sub>Tools to explore the world and organize your community.</sub></td></tr>
+  <tr>
+    <td width="50%" valign="top" align="center"><a href="https://discord.gg/ASBNn9VGsP"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/mistscroll-logo.png" height="76" alt="" /><br /><b>MistScroll</b></a><br /><sub>Discord bot · Community management, progression &amp; automation</sub></td>
+    <td width="50%" valign="top" align="center"><a href="https://ninscroll.maiq.dev"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/ninscroll-atlas.png" height="76" alt="" /><br /><b>NinScroll</b></a><br /><sub>Interactive map · Encyclopedia &amp; build planning</sub></td>
   </tr>
 </table>
 </div>
