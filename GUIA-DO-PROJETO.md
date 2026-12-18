@@ -9,3 +9,5 @@ README do perfil em inglês; card destacado usa tabela compatível com o GitHub,
 - 20/11/2026: Lorota em primeiro, card exclusivo com os três jogos, removido Quiz separado. Demais projetos preservados. Conferir links, assets e renderização antes de publicar.
 
 Verificação (20/11/2026): Lorota em primeiro, três destinos internos e ausência de Quiz separado conferidos. Assets locais carregados. Portfólio revisado em português/inglês, desktop e celular (320/390 px; novo card sem extravasar); perfil conferido em prévia local da tabela do README, sem simular publicação no GitHub. Alterações locais prontas para commit/push pelo proprietário; nenhum commit ou push feito automaticamente. Captura do portfólio em lorota/outputs/integration/maiq-desktop.jpg.
+
+- Quiz Arena usa o símbolo Recortes em assets/lorota/quiz.webp. O destino permanece https://quiz.lorota.app.

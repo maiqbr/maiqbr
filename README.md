@@ -22,7 +22,7 @@
     <td width="25%" valign="top" align="center"><a href="https://sintonia.lorota.app"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/lorota/sintonia-symbol.webp" height="76" alt="" /><br /><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/lorota/sintonia-wordmark.svg" width="140" alt="Sintonia" /></a><br /><sub>Give a clue and find out if everyone is on the same wavelength.</sub></td>
     <td width="25%" valign="top" align="center"><a href="https://resenha.lorota.app"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/lorota/resenha.webp" height="76" alt="" /><br /><b>Resenha</b></a><br /><sub>Get someone to guess the word without saying the five forbidden ones.</sub></td>
     <td width="25%" valign="top" align="center"><a href="https://enigmas.lorota.app"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/lorota/enigmas.webp" height="76" alt="" /><br /><b>Enigmas</b></a><br /><sub>Uncover what happened with yes-or-no questions.</sub></td>
-    <td width="25%" valign="top" align="center"><a href="https://quiz.lorota.app"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/lorota/quiz.webp" height="76" alt="" /><br /><b>Quiz Arena</b></a><br /><sub>Choose a topic and see how many questions you get right.</sub></td>
+    <td width="25%" valign="top" align="center"><a href="https://quiz.lorota.app"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/lorota/quiz.webp?v=recortes-1" height="76" alt="" /><br /><b>Quiz Arena</b></a><br /><sub>Choose a topic and see how many questions you get right.</sub></td>
   </tr>
 </table>
 </div>
