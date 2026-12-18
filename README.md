@@ -46,7 +46,7 @@
   <tr><td colspan="2" align="center"><b>Nin Online</b><br /><sub>Tools to explore the world and organize your community.</sub></td></tr>
   <tr>
     <td width="50%" valign="top" align="center"><a href="https://discord.gg/ASBNn9VGsP"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/mistscroll-logo.png" height="76" alt="" /><br /><b>MistScroll</b></a><br /><sub>Discord bot · Community management, progression &amp; automation</sub></td>
-    <td width="50%" valign="top" align="center"><a href="https://ninscroll.maiq.dev"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/ninscroll-atlas.png" height="76" alt="" /><br /><b>NinScroll</b></a><br /><sub>Interactive map · Encyclopedia &amp; build planning</sub></td>
+    <td width="50%" valign="top" align="center"><a href="https://ninscroll.maiq.dev"><img src="https://raw.githubusercontent.com/maiqbr/maiqbr/main/assets/ninscroll-atlas.png" height="76" alt="" /><br /><b>NinScroll</b></a><br /><sub>Encyclopedia and complete guide to NinOnline</sub></td>
   </tr>
 </table>
 </div>
